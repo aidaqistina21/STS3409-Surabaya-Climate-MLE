@@ -41,7 +41,3 @@ https://01a292f7-fef3-e802-d24c-19405808e387.share.connect.posit.cloud/
 ### Running the Application Locally
 
 Download the repository, install the required R packages, open the project folder in RStudio and run `shiny::runApp()`.
-
-### Academic Purpose
-
-Developed for STS3409 Computational Statistics, Universiti Putra Malaysia (UPM).
